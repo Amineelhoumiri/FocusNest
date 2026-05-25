@@ -30,7 +30,7 @@
     "node-releases": "^2.0.27",
     "picocolors": "^1.1.1",
     "postcss-value-parser": "^4.2.0",
-    "resend": "^6.10.0",
+    "resend": "^6.12.3",
     "source-map-js": "^1.2.1",
     "update-browserslist-db": "^1.2.3"
   },
